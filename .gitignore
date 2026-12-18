@@ -1,0 +1,14 @@
+# Built mod files go to GitHub Releases, not into the repo
+*.package
+*.zip
+release/
+out/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

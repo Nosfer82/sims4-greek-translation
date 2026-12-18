@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Keep the translation byte-exact: some strings contain CRLF line breaks on purpose
+*.csv -text linguist-detectable=false
+*.package binary
