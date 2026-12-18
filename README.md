@@ -6,7 +6,7 @@
 *English version below ↓*
 
 > [!WARNING]
-> **Πιθανά οπτικά προβλήματα.** Το The Sims 4 δεν υποστηρίζει επίσημα τα ελληνικά, οπότε μπορεί να δεις μικρά οπτικά «γλιτσάκια»: κείμενα που δεν χωράνε στο κουμπί ή κόβονται, γράμματα με λίγο διαφορετική εμφάνιση σε τίτλους και κουμπιά, τόνους που δεν φαίνονται σωστά σε κεφαλαία, ή σημεία που έμειναν στα αγγλικά. Δεν επηρεάζουν το παιχνίδι ή τα saves σου. Αν βρεις κάτι, [ανέφερέ το](#-αναφορά-προβλημάτων).
+> **Πιθανά οπτικά προβλήματα.** Το The Sims 4 δεν υποστηρίζει επίσημα τα ελληνικά, οπότε μπορεί να δεις μικρά οπτικά «γλιτσάκια»: κείμενα που δεν χωράνε στο κουμπί ή κόβονται, γράμματα με λίγο διαφορετική εμφάνιση σε τίτλους και κουμπιά, τόνους που δεν φαίνονται σωστά σε κεφαλαία, περίεργα κενά ανάμεσα σε λέξεις ή γράμματα στα κείμενα των οθονών φόρτωσης, ή σημεία που έμειναν στα αγγλικά. Δεν επηρεάζουν το παιχνίδι ή τα saves σου. Αν βρεις κάτι, [ανέφερέ το](#-αναφορά-προβλημάτων).
 
 ## 📦 Τι περιέχει
 
@@ -36,6 +36,7 @@
 - **Μεγάλα κείμενα:** τα ελληνικά είναι συχνά μακρύτερα από τα αγγλικά, οπότε κάποιες λέξεις μπορεί να κόβονται ή να βγαίνουν έξω από κουμπιά και πλαίσια.
 - **Γραμματοσειρές:** τα ελληνικά γράμματα προστέθηκαν στις γραμματοσειρές του παιχνιδιού, οπότε μπορεί να διαφέρουν ελαφρώς στο ύφος, στο πάχος ή στην απόσταση από τα λατινικά.
 - **Τίτλοι και κουμπιά (μικρά κεφαλαία):** εκεί το τελικό **ς** εμφανίζεται ως μικρό **Σ**, κάτι που είναι σωστό για κεφαλαία. Οι τόνοι σε κεφαλαία μπορεί να μη φαίνονται παντού.
+- **Οθόνες φόρτωσης:** τα κείμενα (συμβουλές) στις οθόνες φόρτωσης μπορεί να έχουν περίεργα κενά ανάμεσα σε λέξεις ή γράμματα.
 - **Αμετάφραστα σημεία:** ονόματα, μάρκες και ορισμένοι όροι του παιχνιδιού έχουν μείνει στα αγγλικά.
 - **Πακέτα επέκτασης:** δεν μεταφράζονται ακόμη.
 
@@ -55,7 +56,7 @@
 An unofficial, free **Greek translation** mod for **The Sims 4** (Base Game). It replaces the game's English text with Greek and adds Greek characters to the game's UI fonts.
 
 > [!WARNING]
-> **Possible visual glitches.** The Sims 4 does not officially support Greek, so you may notice minor visual issues: text that overflows or is cut off in buttons, letters that look slightly different in titles and buttons, accents not shown on capitals, or text left in English. These are cosmetic only and do not affect gameplay or saves. Please [report them](#-reporting-issues).
+> **Possible visual glitches.** The Sims 4 does not officially support Greek, so you may notice minor visual issues: text that overflows or is cut off in buttons, letters that look slightly different in titles and buttons, accents not shown on capitals, weird spacing between words or letters in loading screen text, or text left in English. These are cosmetic only and do not affect gameplay or saves. Please [report them](#-reporting-issues).
 
 **Requirements:** game version **1.130.87.1020** (tested), **Base Game** content only, game language set to **English**.
 
