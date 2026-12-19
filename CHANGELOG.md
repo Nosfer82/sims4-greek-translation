@@ -1,5 +1,15 @@
 # Changelog / Ιστορικό αλλαγών
 
+## v1.0.1 — 2026-12-19
+
+- **Διόρθωση:** το μικρό **δ** άφηνε κενό μετά από αυτό στις οθόνες φόρτωσης και στους τίτλους (γραμματοσειρά *The Sims Sans SC*).
+- Προστέθηκαν στιγμιότυπα από το παιχνίδι στο README.
+
+---
+
+- **Fix:** small **δ** left a gap after it in loading screens and titles (*The Sims Sans SC* font).
+- Added in-game screenshots to the README.
+
 ## v1.0.0 — 2026-12-18
 
 Πρώτη δημόσια έκδοση. / First public release.

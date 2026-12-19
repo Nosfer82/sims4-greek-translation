@@ -6,7 +6,17 @@
 *English version below ↓*
 
 > [!WARNING]
-> **Πιθανά οπτικά προβλήματα.** Το The Sims 4 δεν υποστηρίζει επίσημα τα ελληνικά, οπότε μπορεί να δεις μικρά οπτικά «γλιτσάκια»: κείμενα που δεν χωράνε στο κουμπί ή κόβονται, γράμματα με λίγο διαφορετική εμφάνιση σε τίτλους και κουμπιά, τόνους που δεν φαίνονται σωστά σε κεφαλαία, περίεργα κενά ανάμεσα σε λέξεις ή γράμματα στα κείμενα των οθονών φόρτωσης, ή σημεία που έμειναν στα αγγλικά. Δεν επηρεάζουν το παιχνίδι ή τα saves σου. Αν βρεις κάτι, [ανέφερέ το](#-αναφορά-προβλημάτων).
+> **Πιθανά οπτικά προβλήματα.** Το The Sims 4 δεν υποστηρίζει επίσημα τα ελληνικά, οπότε μπορεί να δεις μικρά οπτικά «γλιτσάκια»: κείμενα που δεν χωράνε στο κουμπί ή κόβονται, γράμματα με λίγο διαφορετική εμφάνιση σε τίτλους και κουμπιά, τόνους που δεν φαίνονται σωστά σε κεφαλαία, ή σημεία που έμειναν στα αγγλικά. Δεν επηρεάζουν το παιχνίδι ή τα saves σου. Αν βρεις κάτι, [ανέφερέ το](#-αναφορά-προβλημάτων).
+
+## 📸 Στιγμιότυπα
+
+<img src="screenshots/01_main_menu.jpg" alt="Κύριο μενού" width="100%">
+
+| Φόρτωση παιχνιδιού | Οθόνη φόρτωσης |
+|---|---|
+| <img src="screenshots/02_load_game.jpg" alt="Φόρτωση παιχνιδιού" width="100%"> | <img src="screenshots/03_loading_screen.jpg" alt="Οθόνη φόρτωσης" width="100%"> |
+| **Χάρτης κόσμου** | **Μενού παιχνιδιού** |
+| <img src="screenshots/04_world_map.jpg" alt="Χάρτης κόσμου" width="100%"> | <img src="screenshots/05_game_menu.jpg" alt="Μενού παιχνιδιού" width="100%"> |
 
 ## 📦 Τι περιέχει
 
@@ -36,7 +46,6 @@
 - **Μεγάλα κείμενα:** τα ελληνικά είναι συχνά μακρύτερα από τα αγγλικά, οπότε κάποιες λέξεις μπορεί να κόβονται ή να βγαίνουν έξω από κουμπιά και πλαίσια.
 - **Γραμματοσειρές:** τα ελληνικά γράμματα προστέθηκαν στις γραμματοσειρές του παιχνιδιού, οπότε μπορεί να διαφέρουν ελαφρώς στο ύφος, στο πάχος ή στην απόσταση από τα λατινικά.
 - **Τίτλοι και κουμπιά (μικρά κεφαλαία):** εκεί το τελικό **ς** εμφανίζεται ως μικρό **Σ**, κάτι που είναι σωστό για κεφαλαία. Οι τόνοι σε κεφαλαία μπορεί να μη φαίνονται παντού.
-- **Οθόνες φόρτωσης:** τα κείμενα (συμβουλές) στις οθόνες φόρτωσης μπορεί να έχουν περίεργα κενά ανάμεσα σε λέξεις ή γράμματα.
 - **Αμετάφραστα σημεία:** ονόματα, μάρκες και ορισμένοι όροι του παιχνιδιού έχουν μείνει στα αγγλικά.
 - **Πακέτα επέκτασης:** δεν μεταφράζονται ακόμη.
 
@@ -56,7 +65,9 @@
 An unofficial, free **Greek translation** mod for **The Sims 4** (Base Game). It replaces the game's English text with Greek and adds Greek characters to the game's UI fonts.
 
 > [!WARNING]
-> **Possible visual glitches.** The Sims 4 does not officially support Greek, so you may notice minor visual issues: text that overflows or is cut off in buttons, letters that look slightly different in titles and buttons, accents not shown on capitals, weird spacing between words or letters in loading screen text, or text left in English. These are cosmetic only and do not affect gameplay or saves. Please [report them](#-reporting-issues).
+> **Possible visual glitches.** The Sims 4 does not officially support Greek, so you may notice minor visual issues: text that overflows or is cut off in buttons, letters that look slightly different in titles and buttons, accents not shown on capitals, or text left in English. These are cosmetic only and do not affect gameplay or saves. Please [report them](#-reporting-issues).
+
+**Screenshots:** see [the gallery above](#-στιγμιότυπα).
 
 **Requirements:** game version **1.130.87.1020** (tested), **Base Game** content only, game language set to **English**.
 
@@ -81,6 +92,7 @@ Open an **[Issue](../../issues)** with the text you saw, where you saw it, what 
 | `tools/build_package.py` | Builds the `.package` from the CSV, using a previous release as the template (fonts are kept) |
 | `tools/export_csv.py` | Exports the text of a `.package` back to CSV |
 | `tools/fix_final_sigma.py` | Font fix: stops the final sigma `ς` from showing as `ρ` |
+| `tools/fix_delta.py` | Font fix: removes the gap after small `δ` in titles and loading screens |
 | `tools/fix_typos.py`, `tools/inspect_sigma.py`, `tools/verify_fix.py` | Text checks and fixes |
 | `tools/dbpf.py`, `tools/gfx_*.py` | Readers/writers for the Sims 4 `.package` format and the Scaleform font library |
 
