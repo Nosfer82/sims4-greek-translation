@@ -58,6 +58,10 @@
 
 Διορθώσεις στη μετάφραση είναι πάντα ευπρόσδεκτες: όλα τα κείμενα βρίσκονται στο [`translations/strings_el.csv`](translations/strings_el.csv).
 
+## ☕ Υποστήριξη
+
+Το mod είναι και θα μείνει δωρεάν. Αν σου άρεσε και θέλεις να στηρίξεις τη δουλειά μου, μπορείς να κάνεις μια προαιρετική δωρεά μέσω **[PayPal](https://paypal.me/lampakis)**. Ευχαριστώ!
+
 ---
 
 # 🇬🇧 English
@@ -81,6 +85,10 @@ An unofficial, free **Greek translation** mod for **The Sims 4** (Base Game). It
 
 ### 🐞 Reporting issues
 Open an **[Issue](../../issues)** with the text you saw, where you saw it, what it should say and your game version.
+
+### ☕ Support
+
+The mod is free and will stay free. If you like it and want to support my work, you can make an optional donation through **[PayPal](https://paypal.me/lampakis)**. Thank you!
 
 ---
 
